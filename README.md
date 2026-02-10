@@ -66,8 +66,8 @@ Use this optimized command to run the project. The first run will take ~10 minut
 
 ```bash
 HSA_OVERRIDE_GFX_VERSION=10.3.0 \
-ORT_MIGRAPHX_CACHE_PATH=./.cache \
-ORT_MIGRAPHX_MODEL_CACHE_PATH=./.cache \
+ORT_MIGRAPHX_CACHE_PATH=.cache \
+ORT_MIGRAPHX_MODEL_CACHE_PATH=.cache \
 python tagger.py --model model.onnx --dir images
 ```
 
